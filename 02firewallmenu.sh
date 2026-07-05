@@ -109,7 +109,7 @@ sudo ufw allow out to 192.168.0.0/24 port 6000 comment 'mpd o'
 #radicale 
 echo "radicale in"
 sudo ufw allow from 192.168.0.0/24 to any port 5232  comment 'radicale '
-#sudo ufw allow from 192.168.1.0/24 to any port 5232
+sudo ufw allow out to 192.168.0.0/24 port 5232  comment 'radicale '
 #radicle
 #sudo ufw allow from 192.168.0.0/24 to any port 5232
 #sudo ufw allow from 192.168.2.0/24 to any port 5232
